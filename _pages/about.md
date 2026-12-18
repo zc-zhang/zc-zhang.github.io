@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Specially Appointed Researcher, <a href="https://www.ist.osaka-u.ac.jp/english/majors/ips.php">Department of Information and Physical Sciences</a>, <a href="https://www.osaka-u.ac.jp/en">The University of Osaka</a>
+subtitle: Ph.D. in Information Science and Technology
 
 profile:
   align: right
@@ -26,7 +26,7 @@ latest_posts:
   enabled: false
 ---
 
-Hi! I am **Zhicheng (Charlie) Zhang**, a Specially Appointed Researcher at [The University of Osaka](https://www.osaka-u.ac.jp/en), working with [Prof. Sho Shirasaka](https://www.ist.osaka-u.ac.jp/english/researcher/detail.php?id=17) in the [Nonlinear Mathematical Science Lab](http://www-nomo.ist.osaka-u.ac.jp/en_index.html).
+Hi! I am **Zhicheng Zhang**, a Specially Appointed Researcher at [Nonlinear Mathematical Science Lab](http://www-nomo.ist.osaka-u.ac.jp/en_index.html), <a href="https://www.ist.osaka-u.ac.jp/english/majors/ips.php">Department of Information and Physical Sciences</a>, [The University of Osaka](https://www.osaka-u.ac.jp/en).
 
 From 2024 to 2026, I was a Specific Researcher in the [JST Moonshot Goal 8 Program](https://www8.cao.go.jp/cstp/english/moonshot/sub8_en.html) at Kyoto University, mentored by [Prof. Yoshihiko Susuki](https://y-susuki.github.io/index.html). I received my Ph.D. in Informatics from Osaka University in 2024, advised by [Prof. Yasumasa Fujisaki](http://www-door.ist.osaka-u.ac.jp/fujisaki/index.htm); my M.Sc. in Mathematics from Guilin University of Electronic Technology in 2020 (advisor: [Prof. Zhongjun Ma](https://ieeexplore.ieee.org/author/37593362000)); and my B.A. in Japanese from Changzhou Institute of Technology in 2017. From 2019 to 2020, I was a visiting master's student at The University of Kitakyushu, mentored by [Prof. Masaaki Nagahara](https://nagahara-masaaki.github.io/).
 
